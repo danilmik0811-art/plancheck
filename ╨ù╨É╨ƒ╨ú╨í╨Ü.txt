@@ -1,0 +1,16 @@
+PlanCheck — Django-сайт
+
+1. Распакуйте архив полностью и откройте PlanCheck в PyCharm.
+2. В терминале выполните:
+   python -m pip install -r requirements.txt
+   python manage.py runserver
+3. В браузере откройте http://127.0.0.1:8000/
+4. Выберите пример и нажмите «Открыть демо» либо загрузите свой DXF.
+5. Для DWG установите LibreDWG по README.md; затем:
+   python scripts/generate_demo.py --dwg
+6. Перед защитой:
+   python -m unittest discover -v
+   python scripts/benchmark.py
+   python manage.py check
+
+Сайт локальный. GitHub хранит исходники, а не запускает Django через GitHub Pages.

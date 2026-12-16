@@ -1,0 +1,6 @@
+{
+  "min_width_m": 1.0,
+  "max_aspect_ratio": 10.0,
+  "angle_tolerance_deg": 1.0,
+  "room_min_width_m": {}
+}
